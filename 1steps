@@ -1,0 +1,11 @@
+Step 3:
+Run the simulation:
+ns prog1.tcl
+Step 4:
+Press the Play button in the NAM simulation window to start the simulation.
+Step 5:
+After the simulation finishes, run the AWK script to analyze the trace file:
+awk -f prog1.awk prog1.tr
+Step 6:
+To view the trace file contents manually:
+vi prog1.tr

@@ -1,0 +1,13 @@
+Step 3:
+Run the simulation:
+ns prog2.tcl
+(This opens the NS2 NAM simulation showing the 6-node topology.)
+Step 4:
+Press the Play button in the simulation window to begin the simulation.
+Step 5:
+After the animation finishes, run the AWK script to count dropped packets:
+awk -f prog2.awk prog2.tr
+Step 6:
+To inspect the trace file manually:
+vi prog2.tr
+
